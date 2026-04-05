@@ -192,7 +192,6 @@ function App() {
                                             : "w-37 h-37 object-contain z-2"}
                     alt={showPokeball ? "Empty Poké Ball" : chosenPokemon} 
                 />                               
-              
               </div>
                 <span className='bg-white rounded-sm p-1 mb-2'>
                   <figcaption className='text-nowrap text-[1.3rem]'>{nameValid ? (chosenPokemon ? chosenPokemon : "No Pokémon Selected") : "Invalid Name!"}</figcaption>
@@ -218,7 +217,7 @@ function App() {
             </span>
             {isTopLoading ?
               <div>
-                <img className='loadingBall mt-10' src={pokeballclosed} alt="Closed Pokeball" />
+                <img className='loadingBall mt-20 h-25 w-25' src={pokeballclosed} alt="Closed Pokeball" />
               </div>
             :
               <ul className='flex flex-col items-center'>
